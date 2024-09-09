@@ -9,7 +9,7 @@ configuração e execução do projeto.
 ###### Para obter o repositório em sua máquina instale o git e execute o comando:
 
 ```shell
-git clone https://github.com/alcivansilva7/projeto-bd.git
+git clone https://github.com/alcivansilva7/Projeto-AdminBN.git
 ```
 ### Como Instalar:
 1. Baixe e instale o __Docker Desktop__ para criar as imagens do sistema.  
