@@ -11,6 +11,7 @@ O objetivo principal é propor uma solução para a administração de serviços
 * Docker - Para que o sistema possa funcionar em qualquer ambiente independente de seu sistema operacional.
 * Linux - Para que o sistema tenha um melhor desempenho de resposta.
 * RaspberryPI - Para demonstrar que o sistema roda em qualquer plataforma ainda que haja recursos limitados.
+* Telegram - Por já haver familiaridade com a interface de controle e oferecer uma experiência simplificada e intuitiva.
 
 ###### Para obter o repositório em sua máquina instale o git e execute o comando:
 
