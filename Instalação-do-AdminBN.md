@@ -9,4 +9,6 @@ nele você irá cadastrar os valores das variáveis de ambiente como disposto a 
       * USER_MIKROTIK=<Aqui você deve pôr o usuário do seu MIKROTIK para que o __AdminBN__ possa acessar via __SSH__>
       * PASSWORD_MIKROTIK=<Aqui você deve pôr a senha do seu MIKROTIK para que o __AdminBN__ possa acessar via __SSH__>
       * PORT_SSH=<Aqui você deve pôr a porta __SSH__ do seu MIKROTIK para que o __AdminBN__ possa acessar o equipamento e executar os comandos>
-3. 
+4. Abra o __Docker Desktop__ no seu computador e deixe o __Docker Engine__(motor do docker) iniciar.
+5. Após o __Docker Desktop__ ser iniciado abra o __prompt de comando ou o terminal__, navegue até o diretório do projeto que foi clonado do __github__ e acesse a pasta container.
+6. Dentro da pasta container execute o comando ```docker compose up -d```, esse comando irá criar as imagens docker do __BOT e do Servidor__ já com suas dependências instaladas.
