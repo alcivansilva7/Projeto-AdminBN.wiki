@@ -13,5 +13,5 @@ nele você irá cadastrar os valores das variáveis de ambiente como disposto a 
 5. Após o __Docker Desktop__ ser iniciado abra o __prompt de comando ou o terminal__, navegue até o diretório do projeto que foi clonado do __github__ e acesse a pasta container.
 6. Dentro da pasta container execute o comando ```docker compose up -d```, esse comando irá criar as imagens docker do __BOT e do Servidor__ já com suas dependências instaladas.
 7. Feito o passo anterior você poderá acessar o seu bot via telegram, ele irá solicitar um usuário e senha, por padrão o usuário cadastrado é o __administrador__ e a senha padrão é de __123456__.
-> [!ATENÇÃO]
+> [!CAUTION]
 No seu primeiro uso o Administrador da rede deverá alterar a senha padrão do usuário __administrador__ afim de garantir a segurança da sua rede, __ele jamais deverá manter a senha de administrador como padrão!__
