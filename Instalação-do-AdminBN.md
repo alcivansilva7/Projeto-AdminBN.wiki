@@ -20,4 +20,5 @@ O desenvolvimento do bot Telegram para administração de serviços de rede atin
 Dentre os desafios enfrentados, destacam-se a integração com múltiplos serviços de rede e a implementação de mecanismos de segurança para garantir o uso autorizado do bot. No entanto, esses obstáculos foram superados com sucesso, resultando em um sistema confiável e de fácil manutenção. O projeto também cumpre um papel importante na democratização do acesso a ferramentas de administração de redes, uma vez que possibilita que redes de pequeno
 porte ou com recursos limitados implementem soluções eficientes sem a necessidade de grandes investimentos.
 
-##Dúvidas?
+## Dúvidas?
+Em caso de duvidas entre em contato através dos E-mails: [alcivansilva7@gmail.com](mailto:alcivansilva7@gmail.com) ou [mizael.a@escolar.ifrn.edu.br](mailto:mizael.a@escolar.ifrn.edu.br)
