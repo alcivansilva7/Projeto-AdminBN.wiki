@@ -15,3 +15,6 @@ nele você irá cadastrar os valores das variáveis de ambiente como disposto a 
 7. Feito o passo anterior você poderá acessar o seu bot via telegram, ele irá solicitar um usuário e senha, por padrão o usuário cadastrado é o __administrador__ e a senha padrão é de __123456__.
 > [!CAUTION]
 No seu primeiro uso o Administrador da rede deverá alterar a senha padrão do usuário __administrador__ afim de garantir a segurança da sua rede, __ele jamais deverá manter a senha de administrador como padrão!__
+
+## Conclusão
+Diante do exposto, concluímos que o sistema
